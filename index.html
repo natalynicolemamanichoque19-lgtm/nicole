@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance | Ropa Femenina - Tacna, Tarata</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --primary-color: #f8f9fa;
+            --secondary-color: #212529;
+            --accent-color: #e9ecef;
+            --text-color: #495057;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            color: var(--text-color);
+            background-color: var(--primary-color);
+        }
+        
+        .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 1rem 0;
+        }
+        
+        .navbar-brand {
+            font-weight: 300;
+            letter-spacing: 2px;
+            font-size: 1.5rem;
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 120px 0;
+            text-align: center;
+        }
+        
+        .hero-title {
+            font-weight: 300;
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .section-title {
+            font-weight: 300;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 2px;
+            background-color: var(--secondary-color);
+        }
+        
+        .product-card {
+            border: none;
+            transition: transform 0.3s ease;
+            margin-bottom: 2rem;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .product-img {
+            height: 300px;
+            object-fit: cover;
+        }
+        
+        .about-section {
+            background-color: var(--accent-color);
+            padding: 80px 0;
+        }
+        
+        .contact-info {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .contact-info li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .contact-info i {
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 3rem 0;
+        }
+        
+        .social-icons a {
+            color: white;
+            margin-right: 15px;
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+        
+        .social-icons a:hover {
+            color: var(--accent-color);
+        }
+        
+        .btn-outline-dark {
+            border-radius: 0;
+            padding: 10px 30px;
+            letter-spacing: 1px;
+        }
+        
+        .btn-dark {
+            border-radius: 0;
+            padding: 10px 30px;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">ELEGANCE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#productos">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#nosotros">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+        <div class="container">
+            <h1 class="hero-title">ELEGANCIA Y ESTILO PARA LA MUJER MODERNA</h1>
+            <p class="lead mb-4">Descubre nuestra colección exclusiva de ropa femenina en Tacna, Tarata</p>
+            <a href="#productos" class="btn btn-outline-dark">VER COLECCIÓN</a>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section id="productos" class="py-5">
+        <div class="container">
+            <h2 class="section-title">NUESTROS PRODUCTOS</h2>
+            <div class="row">
+                <!-- Producto 1 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top product-img" alt="Vestido elegante">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Vestidos Elegantes</h5>
+                            <p class="card-text">Vestidos para ocasiones especiales con diseños únicos.</p>
+                            <a href="#" class="btn btn-dark">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top product-img" alt="Blusas casuales">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Blusas Casuales</h5>
+                            <p class="card-text">Blusas cómodas y con estilo para el día a día.</p>
+                            <a href="#" class="btn btn-dark">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://images.unsplash.com/photo-1582418702059-97ebafb35d09?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="card-img-top product-img" alt="Pantalones de moda">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Pantalones de Moda</h5>
+                            <p class="card-text">Pantalones con los últimos diseños y tendencias.</p>
+                            <a href="#" class="btn btn-dark">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="section-title text-start">SOBRE NOSOTROS</h2>
+                    <p>En <strong>Elegance</strong>, nos dedicamos a ofrecer la mejor selección de ropa femenina en Tacna, provincia de Tarata. Nuestro objetivo es brindar prendas de calidad que combinen estilo, comodidad y elegancia para la mujer moderna.</p>
+                    <p>Con años de experiencia en el sector de la moda, nuestro equipo selecciona cuidadosamente cada prenda para asegurar que cumpla con los más altos estándares de calidad y las últimas tendencias de la moda.</p>
+                    <p>Visítanos en nuestra tienda física y descubre por qué somos la opción preferida de las mujeres en Tarata.</p>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" class="img-fluid rounded" alt="Nuestra tienda">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <h2 class="section-title">CONTACTO</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Información de Contacto</h4>
+                    <ul class="contact-info">
+                        <li><i class="bi bi-geo-alt"></i> Av. Principal #123, Tarata, Tacna, Perú</li>
+                        <li><i class="bi bi-telephone"></i> +51 952 123 456</li>
+                        <li><i class="bi bi-envelope"></i> info@elegance-tarata.com</li>
+                        <li><i class="bi bi-clock"></i> Lunes a Sábado: 9:00 AM - 7:00 PM</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>Envíanos un Mensaje</h4>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Mensaje" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>ELEGANCE</h5>
+                    <p>Tu tienda de ropa femenina de confianza en Tarata, Tacna.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                    <p class="mt-3">&copy; 2023 Elegance. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Form submission handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Gracias por tu mensaje. Te contactaremos pronto.');
+            this.reset();
+        });
+
+        // Navbar background change on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white');
+            } else {
+                navbar.classList.remove('bg-white');
+            }
+        });
+    </script>
+</body>
+</html>
